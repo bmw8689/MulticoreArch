@@ -90,7 +90,7 @@
 - 不承诺具体性能数字，不替代仿真、联调与实物验证；
 - 后续若进入工程阶段，再另行补充器件选型、电路参数与实测数据。
 
-> 本架构后续升级为「面向具身智能的众核全局数据流并行架构」，见 [embodied-multicore-dataflow-architecture.md](embodied-multicore-dataflow-architecture.md)。
+> 本架构后续升级为「面向具身智能的众核全局数据流并行架构」，见独立仓库 [EmbodiedCore](https://github.com/bmw8689/EmbodiedCore)。
 
 ---
 
